@@ -9,5 +9,6 @@ public interface IItemService
     Item? GetById(int id);
     IEnumerable<Item> GetAll();
     IEnumerable<Item> Search(string? text, int? categoryId, ItemType? type);
+    IEnumerable<Item> GetByUser(int userId);                  // sendet e një përdoruesi
     void MarkAsReturned(int itemId);                          // sendi u kthye te pronari
 }

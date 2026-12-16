@@ -66,4 +66,7 @@ public class ItemService : IItemService
         _unitOfWork.Items.Update(item);
         _unitOfWork.SaveChanges();
     }
+
+    public IEnumerable<Item> GetByUser(int userId)
+    => _unitOfWork.Items.Find(i => i.UserId == userId);
 }
