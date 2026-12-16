@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LostFound.Demo/LostFound.Demo.csproj" Id="f370f82d-d15b-434c-beba-862a66ba9ab7" />
+  <Project Path="LostFound.Domain/LostFound.Domain.csproj" Id="0e30f78c-f7d7-49fe-ab2a-db4634117d67" />
+  <Project Path="LostFound.DomainApi/LostFound.DomainApi.csproj" Id="9a945378-e282-4d47-9a4e-dfef77138152" />
+</Solution>
